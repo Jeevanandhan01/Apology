@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FFF8F0">
+  <title>A Purr-fect Little Apology</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%B1%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#cards">Skip to the story</a>
+
+  <header class="topbar">
+    <p class="progress-text" id="progressText" aria-live="polite">A little story: 1 of 6</p>
+    <nav aria-label="Story sections">
+      <ol class="dots">
+        <li><a href="#welcome" aria-label="Welcome">🐾</a></li>
+        <li><a href="#cards" aria-label="Three messages">🐾</a></li>
+        <li><a href="#memories" aria-label="Memories">🐾</a></li>
+        <li><a href="#whatif" aria-label="What if video">🐾</a></li>
+        <li><a href="#letter" aria-label="Letter">🐾</a></li>
+        <li><a href="#game" aria-label="Game">🐾</a></li>
+      </ol>
+    </nav>
+  </header>
+
+  <button type="button" class="music" id="music" aria-label="Play music" hidden>🔇</button>
+
+  <div class="floaties" id="floaties" aria-hidden="true"></div>
+
+  <main>
+    <section id="welcome" class="hero">
+      <p class="eyebrow" id="hello"></p>
+      <div class="hero-cat" id="heroCat"></div>
+      <h1>Chello ! 🥺🐱</h1>
+      <p class="lead">Unakaga intha website create pannen harshu konjam paru 🙂</p>
+      <button type="button" class="btn" id="openBtn">Open pannu 🐾</button>
+      <p class="subtitle" id="subtitle"></p>
+    </section>
+
+    <div class="trail" aria-hidden="true"><span>🐾</span><span>🐾</span><span>🐾</span></div>
+
+    <section id="cards" class="reveal" tabindex="-1">
+      <h2>Ithellam nan pannirukanum</h2>
+      <p class="intro">Three little letters. Ithellam open panni paru kannu</p>
+      <div class="cards" id="cardList"></div>
+      <p class="after-cards" id="afterCards" role="status"></p>
+    </section>
+
+    <div class="trail" aria-hidden="true"><span>🐾</span><span>🐾</span><span>🐾</span></div>
+
+    <section id="memories" class="reveal">
+      <h2>Our little collection of memories</h2>
+      <p class="intro">Photos click panni paru.</p>
+      <ul class="gallery" id="gallery"></ul>
+    </section>
+
+    <div class="trail" aria-hidden="true"><span>🐾</span><span>🐾</span><span>🐾</span></div>
+
+    <section id="whatif" class="reveal">
+      <h2>What if ellame smooth ah nadanthu iruntha?</h2>
+      <p class="intro">Ipdi dhan nan imagine pannen achu 🥺</p>
+      <div class="lights" aria-hidden="true"></div>
+      <div class="tv">
+        <div class="screen" id="screen">
+          <div class="video-wait">
+            <div class="mini-cat" id="tvCat"></div>
+            <p>Our alternate Christmas story is being prepared...</p>
+          </div>
+        </div>
+        <p class="tv-paws" aria-hidden="true">🐾 ● ● 🐾</p>
+      </div>
+      <p class="video-desc" id="videoDesc"></p>
+      <blockquote class="end-card hand" id="endCard"></blockquote>
+    </section>
+
+    <div class="trail" aria-hidden="true"><span>🐾</span><span>🐾</span><span>🐾</span></div>
+
+    <section id="letter" class="reveal">
+      <h2>En heart la irunthu oru letter</h2>
+      <article class="paper">
+        <div class="mini-cat" id="letterCat"></div>
+        <h3 class="hand">En chellathukaga eluthunathu </h3>
+        <button type="button" class="btn small ghost" id="showAll">Show all text</button>
+        <div class="letter-body" id="letterBody"></div>
+        <p class="closing" id="closing"></p>
+        <div class="mini-cat" id="heartCat"></div>
+        <p class="sorry hand" id="sorry"></p>
+        <p class="sign hand" id="sign"></p>
+      </article>
+    </section>
+
+    <div class="trail" aria-hidden="true"><span>🐾</span><span>🐾</span><span>🐾</span></div>
+
+    <section id="game" class="reveal">
+      <h2>Do you still love me ? 🐱</h2>
+      <p class="intro">If yes na below questions answer panni enaku enna choose panna nu sollu</p>
+      <div class="game-card" id="gameCard"></div>
+    </section>
+  </main>
+
+  <dialog id="letterDialog" aria-labelledby="dlgTitle">
+    <button type="button" class="close" data-close aria-label="Close">×</button>
+    <div class="dlg-art" id="dlgArt"></div>
+    <h3 id="dlgTitle"></h3>
+    <p id="dlgText"></p>
+    <button type="button" class="btn small" data-close>Back to the letters</button>
+  </dialog>
+
+  <dialog id="lightbox" aria-label="Photo">
+    <button type="button" class="close" data-close aria-label="Close photo">×</button>
+    <img id="lbImg" alt="">
+    <p class="hand" id="lbCaption"></p>
+  </dialog>
+
+  <noscript><p class="noscript">Please turn on JavaScript to open this little surprise. 🐾</p></noscript>
+
+  <script src="js/content.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
